@@ -1,3 +1,9 @@
+<?php
+session_start();
+include "koneksi.php";
+?>
+
+
 <?php 
 include "koneksi.php";
 

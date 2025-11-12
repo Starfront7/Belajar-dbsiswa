@@ -1,10 +1,17 @@
 <?php
+session_start();
+include "koneksi.php";
+?>
+
+
+
+<?php
 include "navbar.php";
 
 ?>
 
 <div class="container-fluid mt-3">
-    <h3>Data Mahasiswa</h3>
+    <h3>pendaftaran</h3>
     <form action="proses.php" method="POST">
         <div class="form-group">
             <label for="id_pendaftaran"> ID pendaftaran :</label>

@@ -15,7 +15,7 @@
         <div class="container-fluid">
             <ul class="navbar-nav">
                 <li class="nav-item">
-                    <a class="nav-link" href="index.php">Home</a>
+                    <a class="nav-link" href="index.php">pendaftaran</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="panitia.php">panita</a>
